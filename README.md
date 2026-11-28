@@ -3,7 +3,7 @@
 Одностраничный сайт обучения вайбкодингу: 3 часа, 50 000 ₸, запись через WhatsApp.
 Весь сайт лежит в одном файле `index.html`, ничего собирать не нужно.
 
-Сайт: https://wowassel-prog.github.io/uptown-coaching/
+Сайт: https://wowassel-prog.github.io/vibecoding/
 
 ## Что на странице
 
